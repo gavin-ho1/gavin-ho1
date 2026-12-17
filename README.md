@@ -1,4 +1,4 @@
-<img src="profile.svg" height="210" alt="profile pic" align="left"><samp>
+<img src="profile.svg" height="200" alt="profile pic" align="left"><samp>
 <b>gavin-ho1@github</b><br>
 ────────────────<br>
 <b>Email</b>: <a href="mailto:gavintyho@gmail.com">gavintyho@gmail.com</a><br>
